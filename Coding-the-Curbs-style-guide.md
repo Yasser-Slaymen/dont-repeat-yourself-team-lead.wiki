@@ -6,7 +6,7 @@ Hier stelde ik voor om een ​​vergadering te houden via de spiegel, waar elke
 
 Hier is de link naar hun [miro-projec](https://miro.com/app/board/uXjVP4AO-vQ=/).
 
-## Mijn feedback voor de styleguide
+## Mijn feedback voor de styleguide & Design
 Ik en Daphne hebben feedback gegeven op hun desing en site gegeven. Ik had bijvoorbeeld feedback gegeven over de uitlinen van afbeeldingen en dat ze een aan huisstij moeten volhouden. Ze moeten meer aandacht besteden aan kleine details.
 
 Eindpresentatie
