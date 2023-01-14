@@ -1,4 +1,4 @@
-### Coding the Curbs style guide
+# Coding the Curbs style guide
 
 Het is de taak van de eerste jaars om gezamelijk een style guide te maken. De user story die hierbij hoort is: Huisstijl op de juiste manier toepassen.
 
