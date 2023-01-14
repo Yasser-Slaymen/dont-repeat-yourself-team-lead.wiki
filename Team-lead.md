@@ -5,7 +5,7 @@ Het is de taak van de eerste jaars om gezamelijk een style guide te maken. De us
 ## Standups
 Hier stelde ik voor om een ​​vergadering te houden via de spiegel, waar elke student een screenshot van zijn project kan plakken, waar hij tips kan krijgen, en dat deed ik met Daphne.
 
-Hier is de link naar hun [projectboard](https://github.com/users/luukbrauckmann/projects/2/views/1).
+Hier is de link naar hun [miro-projec](https://miro.com/app/board/uXjVP4AO-vQ=/).
 
 ## Mijn feedback voor de styleguide
 Ik en Daphne hebben feedback gegeven op hun desing en site gegeven. Ik had bijvoorbeeld feedback gegeven over de uitlinen van afbeeldingen en dat ze een aan huisstij moeten volhouden. Ze moeten meer aandacht besteden aan kleine details.
