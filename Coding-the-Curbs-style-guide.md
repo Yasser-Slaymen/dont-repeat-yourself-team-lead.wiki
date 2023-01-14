@@ -11,3 +11,11 @@ Ik en Daphne hebben feedback gegeven op hun desing en site gegeven. Ik had bijvo
 
 Eindpresentatie
 Alleen vier eerste jaars waren gekomen. Dit was erg jammer, want het is handig om advies op het onafgemaakte werk te krijgen. De feedback van de opdrachtgever was grotendeels positief. Een van de punten was dat de style guide meer consistent kan worden door een algemene margin aan te houden. Ook vond de opdrachtgever het jammer dat niet alle eerste jaars er waren, omdat hij meer uitleg wou over sommige onderdelen van de style guide.
+
+
+
+![Screenshot 2023-01-15 001459](https://user-images.githubusercontent.com/90189815/212501166-9e71fd0d-0dc7-48ce-b5be-f53c31598b2a.png)
+
+
+
+
