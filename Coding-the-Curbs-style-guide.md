@@ -15,6 +15,8 @@ Alleen vier eerste jaars waren gekomen. Dit was erg jammer, want het is handig o
 
 
 ![Screenshot 2023-01-15 001459](https://user-images.githubusercontent.com/90189815/212501166-9e71fd0d-0dc7-48ce-b5be-f53c31598b2a.png)
+*Team group
+![Screenshot 2023-01-23 112805](https://user-images.githubusercontent.com/90189815/214017743-67021576-882f-40f6-a506-06966c1c47bf.png)
 
 
 
