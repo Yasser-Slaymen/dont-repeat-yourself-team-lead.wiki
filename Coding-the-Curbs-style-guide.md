@@ -2,7 +2,7 @@
 Het is de taak van de eerste jaars om gezamelijk een style guide te maken. De user story die hierbij hoort is: Huisstijl op de juiste manier toepassen.
 
 ## Standups
-Hier stelde ik voor om een ​​vergadering te houden via de spiegel, waar elke student een screenshot van zijn project kan plakken, waar hij tips kan krijgen, en dat deed ik met Daphne.
+Hier stelde ik voor om een ​​vergadering te houden via de miro, waar elke student een screenshot van zijn project kan plakken, waar hij tips kan krijgen, en dat deed ik met Daphne.
 
 Hier is de link naar hun [miro-projec](https://miro.com/app/board/uXjVP4AO-vQ=/).
 
